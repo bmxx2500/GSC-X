@@ -33,7 +33,8 @@ WRITING A SCRIPT (THE SAME FOR EVERY GAME)
 2. Choose the game first. Each game has its own functions and file format.
 3. Press Ctrl+N for a new script, or Ctrl+O to open one from "examples".
 4. Mistakes are marked while you type.
-5. Press Ctrl+S to save, then F7 to compile.
+5. Press Ctrl+S to save, then F7 to compile. Choose .gscbin (.gscc for some
+   games) or .gsc: both hold the same compiled script.
 6. The result goes into a folder called "compiled": next to the script, or in
    the project folder if you have one open.
 

@@ -61,7 +61,7 @@ GSC-X is a Windows toolkit for Call of Duty's GSC scripts. It has an editor with
 2. Open `GSCStudio.exe`. Windows may show a warning, because the program is not signed.
 3. Choose your game on the right.
 4. Open a script from `examples`, or press **Ctrl+N** for a new one.
-5. Press **F7** to compile. The result is saved in a folder called `compiled`.
+5. Press **F7** to compile, and choose the file ending: `.gscbin` (`.gscc` for some games) or `.gsc`. Both hold the same compiled script. It is saved in a folder called `compiled`.
 
 ## Load scripts in WWII
 
