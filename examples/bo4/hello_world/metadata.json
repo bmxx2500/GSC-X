@@ -1,0 +1,13 @@
+{
+    "name": "Hello World",
+    "data": [
+        {
+            "type": "scriptparsetree",
+            "name": "scripts/shield/hello_world.gsc",
+            "path": "hello_world.gsc",
+            "hooks": [
+                "scripts/zm_common/load.gsc"
+            ]
+        }
+    ]
+}
